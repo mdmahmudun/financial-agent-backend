@@ -1,0 +1,5 @@
+{
+  "intent": "comparison_analysis",
+  "companies": ["AAPL", "MSFT"],
+  "comparison_focus": "financial"
+}

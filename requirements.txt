@@ -1,0 +1,15 @@
+crewai
+openai
+chromadb
+sentence-transformers
+pypdf
+pandas
+python-dotenv
+tqdm
+streamlit
+torch
+torchvision
+fastapi
+uvicorn
+requests
+python-multipart
